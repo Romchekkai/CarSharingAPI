@@ -1,0 +1,80 @@
+[
+  {
+    "id": 1,
+    "name": "Romario",
+    "email": "rmario@example.com",
+    "balance": 14400.0
+  },
+  {
+    "id": 2,
+    "name": "Jadabra",
+    "email": "adabra@mail.com",
+    "balance": 4000.0
+  },
+  {
+    "id": 3,
+    "name": "Alice",
+    "email": "alice@example.com",
+    "balance": 100.0
+  },
+  {
+    "id": 4,
+    "name": "Bob",
+    "email": "bob@ex.com",
+    "balance": 169.0
+  },
+  {
+    "id": 5,
+    "name": "Charlie",
+    "email": "charlie@ex.com",
+    "balance": 10.0
+  },
+  {
+    "id": 6,
+    "name": "David",
+    "email": "david@ex.com",
+    "balance": 80.0
+  },
+  {
+    "id": 7,
+    "name": "Alice",
+    "email": "alice@ex.com",
+    "balance": 0.0
+  },
+  {
+    "id": 8,
+    "name": "Alex",
+    "email": "alex@ex.com",
+    "balance": 0.0
+  },
+  {
+    "id": 9,
+    "name": "Eve",
+    "email": "eve@ex.com",
+    "balance": 150.0
+  },
+  {
+    "id": 10,
+    "name": "Иван Петров",
+    "email": "ivan@example.com",
+    "balance": 100.5
+  },
+  {
+    "id": 11,
+    "name": "Анна",
+    "email": "anna@example.com",
+    "balance": 169.0
+  },
+  {
+    "id": 12,
+    "name": "Бедный",
+    "email": "poor@example.com",
+    "balance": 10.0
+  },
+  {
+    "id": 13,
+    "name": "Богатый",
+    "email": "rich@example.com",
+    "balance": 80.0
+  }
+]

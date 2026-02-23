@@ -1,0 +1,149 @@
+[
+  {
+    "id": 1,
+    "model": "Toyota",
+    "location": "Moscov",
+    "rate_per_hour": 200.0,
+    "available": false
+  },
+  {
+    "id": 4,
+    "model": "Hunday",
+    "location": "ЮПитер",
+    "rate_per_hour": 300.0,
+    "available": false
+  },
+  {
+    "id": 5,
+    "model": "Mitsub",
+    "location": "KGT",
+    "rate_per_hour": 250.0,
+    "available": true
+  },
+  {
+    "id": 6,
+    "model": "Tesla",
+    "location": "Moscow",
+    "rate_per_hour": 15.5,
+    "available": false
+  },
+  {
+    "id": 7,
+    "model": "BMW",
+    "location": "Spb",
+    "rate_per_hour": 20.0,
+    "available": false
+  },
+  {
+    "id": 8,
+    "model": "Tesla",
+    "location": "Moscow",
+    "rate_per_hour": 15.5,
+    "available": true
+  },
+  {
+    "id": 9,
+    "model": "BMW",
+    "location": "Spb",
+    "rate_per_hour": 20.0,
+    "available": false
+  },
+  {
+    "id": 10,
+    "model": "Ford",
+    "location": "Village",
+    "rate_per_hour": 12.0,
+    "available": true
+  },
+  {
+    "id": 11,
+    "model": "Tesla",
+    "location": "Moscow",
+    "rate_per_hour": 15.5,
+    "available": true
+  },
+  {
+    "id": 12,
+    "model": "BMW",
+    "location": "Spb",
+    "rate_per_hour": 20.0,
+    "available": false
+  },
+  {
+    "id": 13,
+    "model": "Ford",
+    "location": "Village",
+    "rate_per_hour": 12.0,
+    "available": true
+  },
+  {
+    "id": 14,
+    "model": "Tesla",
+    "location": "Moscow",
+    "rate_per_hour": 15.5,
+    "available": true
+  },
+  {
+    "id": 15,
+    "model": "BMW",
+    "location": "Spb",
+    "rate_per_hour": 20.0,
+    "available": false
+  },
+  {
+    "id": 16,
+    "model": "Ford",
+    "location": "Village",
+    "rate_per_hour": 12.0,
+    "available": true
+  },
+  {
+    "id": 17,
+    "model": "Tesla",
+    "location": "Moscow",
+    "rate_per_hour": 15.5,
+    "available": true
+  },
+  {
+    "id": 18,
+    "model": "BMW",
+    "location": "Spb",
+    "rate_per_hour": 20.0,
+    "available": false
+  },
+  {
+    "id": 19,
+    "model": "Ford",
+    "location": "Village",
+    "rate_per_hour": 12.0,
+    "available": true
+  },
+  {
+    "id": 20,
+    "model": "Ford",
+    "location": "Village",
+    "rate_per_hour": 12.0,
+    "available": true
+  },
+  {
+    "id": 21,
+    "model": "Toyota Camry",
+    "location": "Москва",
+    "rate_per_hour": 15.5,
+    "available": false
+  },
+  {
+    "id": 22,
+    "model": "BMW",
+    "location": "Москва",
+    "rate_per_hour": 20.0,
+    "available": false
+  },
+  {
+    "id": 23,
+    "model": "Ford",
+    "location": "Village",
+    "rate_per_hour": 12.0,
+    "available": true
+  }
+]
